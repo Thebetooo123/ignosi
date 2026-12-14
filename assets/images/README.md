@@ -21,18 +21,33 @@ Multimedia del sitio, autoalojada (sin CDNs ni URLs externas). **Todas las imág
 
 ## Imágenes de servicios
 
-Una por sección de `servicios/index.html`, todas mostradas mediante `.ig-service-img`:
+Una por sección de `servicios/index.html`, todas mostradas mediante `.ig-service-img`.
 
 | Archivo | Servicio |
 |---|---|
-| `service-redes-comunicaciones.webp` | Redes y Comunicaciones (Cisco, Aruba, Ubiquiti, TP-Link) |
-| `service-seguridad-informatica.webp` | Seguridad Informática (Fortinet, Check Point, Kaspersky) |
-| `service-seguridad-electronica.webp` | Seguridad Electrónica (Hikvision, Dahua, Bosch, ZKTeco) |
-| `service-cableado-estructurado.webp` | Cableado Estructurado (Panduit, Charofil, Linkedpro) |
-| `service-servidores.webp` | Servidores y virtualización (APC, Tripp-Lite) |
-| `service-cloud.webp` | Cloud (Microsoft Azure, AWS, Veeam) |
-| `service-equipo-computo.webp` | Equipo de Cómputo (Dell, HP, Lenovo, Logitech, Western Digital) |
-| `service-soporte-tecnico.webp` | Soporte Técnico / operaciones NOC |
+| `service-cableado-estructurado.webp` | Cableado Estructurado |
+| `service-control-acceso.webp` | Control de Acceso |
+| `service-deteccion-incendios.webp` | Detección de Incendios |
+| `service-videovigilancia.webp` | Videovigilancia (CCTV) |
+| `service-redes-telecomunicaciones.webp` | Redes y Telecomunicaciones |
+| `service-servidores-equipo-computo.webp` | Servidores y Equipo de Cómputo |
+| `service-accesorios-perifericos.webp` | Accesorios y Periféricos |
+| `service-licenciamiento-software.webp` | Licenciamiento de Software |
+
+## Logos de clientes
+
+Cinta en scroll infinito (`quienes-somos/index.html`), logos blancos del Portafolio de Servicios 2026:
+
+| Archivo | Cliente |
+|---|---|
+| `cliente-tec-monterrey.webp` | Tecnológico de Monterrey |
+| `cliente-heb.webp` | H-E-B |
+| `cliente-trak.webp` | Trak Transportaciones |
+| `cliente-pmn.webp` | PMN Productos Minerales del Norte |
+| `cliente-tecmilenio.webp` | Universidad Tecmilenio |
+| `cliente-aso-alloy.webp` | ASO Alloy de México |
+| `cliente-rsm.webp` | RSM Rigging Services de México |
+| `cliente-axon.webp` | axon cables and connectors |
 
 ## Marca y contenido
 
@@ -41,11 +56,10 @@ Una por sección de `servicios/index.html`, todas mostradas mediante `.ig-servic
 | `logo-ignosi.webp` | Logo del header (`partials/header.html`), dimensionado por `.ig-header-logo` |
 | `ImagenCorporativa1.webp` | Fotografía de "Nuestra Esencia" (`quienes-somos/index.html`) |
 | `about-engineer-rack.webp` | Fotografía de "Bienvenido a IGNOSI" (`index.html`) |
-| `clientes1.webp` … `clientes8.webp` | Logos de clientes, cinta en scroll infinito (`quienes-somos/index.html`) |
-| `aliados1.webp` … `aliados9.webp` | Logos de aliados tecnológicos, cinta en scroll infinito (`quienes-somos/index.html`) |
+
 
 ## Notas
 
 - `about-engineer-rack.webp` procede de un *placeholder* de baja resolución (990×279 originales). Antes de producción conviene reemplazarlo por fotografía propia en mayor resolución, manteniendo el nombre de archivo o actualizando el `src` en `index.html`.
-- Los logos de clientes y aliados se convirtieron en modo *near-lossless* para conservar nítidas las líneas finas y el texto de cada marca.
+- Los logos de clientes se convirtieron en modo *near-lossless* para conservar nítidas las líneas finas y el texto de cada marca. Son logos blancos (versión del Portafolio de Servicios 2026), por eso la cinta de clientes es negra (`bg-black`): sobre fondo claro no se verían.
 - Al añadir una imagen: convertirla a `.webp` antes de commitearla y referenciarla con ruta relativa (`./assets/images/...` desde la raíz, `../assets/images/...` desde una subcarpeta). Nunca con ruta absoluta ni URL externa.

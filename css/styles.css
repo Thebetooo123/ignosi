@@ -228,6 +228,7 @@ h1, h2, h3, h4, h5, h6,
     object-position: center;
 }
 
+
 .ig-hover-lift,
 .ig-service-card-hover {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -276,9 +277,6 @@ h1, h2, h3, h4, h5, h6,
 }
 .ig-marquee-track:hover {
     animation-play-state: paused;
-}
-.ig-marquee-reverse {
-    animation-direction: reverse;
 }
 .ig-marquee-item {
     padding: 0 1.5rem;

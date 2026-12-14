@@ -30,7 +30,7 @@ Es un sitio **estático puro**: no tiene backend, base de datos, paso de compila
 ```
 ignosi/
 ├── index.html                  # Home
-├── servicios/index.html        # Detalle de los 8 servicios  → /servicios
+├── servicios/index.html        # Portafolio: 2 verticales (Instalaciones Especiales + Tecnologías de Información), Integración y modelo comercial  → /servicios
 ├── quienes-somos/index.html    # Perfil corporativo          → /quienes-somos
 ├── contacto/index.html         # Formulario de contacto      → /contacto
 │
@@ -63,7 +63,7 @@ Cada página secundaria vive en **su propia carpeta con un `index.html` dentro**
 
 | Ruta | Archivo | Contenido |
 |---|---|---|
-| `/` | `index.html` | Hero con video en loop, tarjetas de introducción, bloque "Bienvenido a IGNOSI", banner parallax y cuadrícula de los 8 servicios |
+| `/` | `index.html` | Hero con video en loop, tarjetas de introducción, bloque "Bienvenido a IGNOSI", banner parallax y cuadrícula de los 8 servicios del portafolio 2026 |
 | `/servicios` | `servicios/index.html` | Una `<section>` por servicio en zig-zag cromático: fondos alternados (impar/par) y tarjeta interna con degradado de marca |
 | `/quienes-somos` | `quienes-somos/index.html` | Hero con video, "Nuestra Esencia", misión/visión/valores y dos cintas de logos en scroll infinito |
 | `/contacto` | `contacto/index.html` | Tarjeta clara sobre fondo oscuro con formulario validado por HTML5 |
@@ -129,7 +129,7 @@ Los tokens de marca están centralizados como variables propias y se reutilizan 
 | Fondos | `ig-features-bg`, `ig-features-bg-plain`, `ig-banner-bg`, `ig-page-bg-diagram`, `ig-services-bg`, `ig-service-bg-odd`, `ig-service-bg-even` | No hay utilidades de `background-image` ni `background-attachment` |
 | Servicios | `ig-service-gradient-odd`, `ig-service-gradient-even`, `ig-service-img`, `ig-service-icon`, `ig-service-icon-lg` | No hay utilidades de `linear-gradient()` ni de altura en píxeles |
 | Interacción | `ig-hover-lift`, `ig-service-card-hover`, `ig-link-hover-white`, `ig-btn-pulse`, `ig-reveal`, `ig-delay-1` | Bootstrap no genera variantes `:hover` de sus utilidades ni animaciones de énfasis |
-| Marquee | `ig-marquee-shell`, `ig-marquee-track`, `ig-marquee-reverse`, `ig-marquee-item` | No existe componente de scroll continuo infinito |
+| Marquee | `ig-marquee-shell`, `ig-marquee-track`, `ig-marquee-item` | No existe componente de scroll continuo infinito |
 | Marca | `ig-text-gold`, `ig-border-gold`, `ig-btn-gold`, `ig-rule`, `ig-header-logo`, `ig-footer-icon` | Colores de marca fuera de la paleta de Bootstrap; alturas en píxeles fijos |
 
 Las animaciones respetan `prefers-reduced-motion: reduce`.
@@ -171,7 +171,7 @@ Cada página usa el prefijo relativo que corresponde a su profundidad:
 Criterios de codificación aplicados:
 
 - **Fotografías, renders y fondos** → WebP con pérdida, calidad 82.
-- **Logotipos** (`logo-ignosi`, `clientes*`, `aliados*`) → WebP *near-lossless*, para que el texto y las líneas finas de cada marca queden sin artefactos.
+- **Logotipos** (`logo-ignosi`, `cliente-*`) → WebP *near-lossless*, para que el texto y las líneas finas de cada marca queden sin artefactos.
 - **Videos `.mp4`** (`hero_inicio`, `hero_quienes-somos`) → **no se tocan**; WebP es un formato de imagen y no aplica.
 
 Al añadir una imagen nueva: convertirla a `.webp` antes de commitearla, guardarla en `assets/images/` y referenciarla con ruta relativa. No se admiten URLs externas (ver *Sin dependencias de red* abajo).
